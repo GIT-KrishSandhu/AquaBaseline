@@ -1,0 +1,8 @@
+deliverables/
+docs/
+scripts/
+backend/tests/
+backend/.venv/
+render.yaml
+PROGRESS.md
+README.md

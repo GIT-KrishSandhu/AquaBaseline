@@ -4,7 +4,10 @@ Hour-aware Isolation Forest per building with plain-language explanation generat
 
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import IsolationForest
+try:
+    from sklearn.ensemble import IsolationForest
+except ImportError:
+    from .iforest import NumpyIsolationForest as IsolationForest
 from typing import Dict, Any, Tuple, List, Optional
 
 def compute_hourly_baselines(tr: pd.DataFrame) -> Tuple[pd.Series, pd.Series, pd.Series]:

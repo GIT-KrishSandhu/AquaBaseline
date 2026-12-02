@@ -12,7 +12,10 @@ import json
 import datetime
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import IsolationForest
+try:
+    from sklearn.ensemble import IsolationForest
+except ImportError:
+    from .iforest import NumpyIsolationForest as IsolationForest
 from typing import Dict, Any, List
 
 from .sim import BUILDINGS, simulate_raw, aggregate_hourly
