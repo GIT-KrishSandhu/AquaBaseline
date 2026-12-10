@@ -40,18 +40,21 @@ from .db import (
 from .metrics import compute_esg_and_scaleup
 from .quality import audit_dataset_csv
 from .research import get_research_summary, get_dataset_path
+from .field.db import init_field_db
+from .field.router import router as field_router
 
 from contextlib import asynccontextmanager
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_db()
+    init_field_db()
     seed_all_buildings()
     yield
 
 app = FastAPI(
     title="AquaBaseline API",
-    description="Smart water monitoring with AI anomaly detection, ESG metrics and data quality audits.",
+    description="Smart water monitoring with AI anomaly detection, ESG metrics, data quality audits, and AquaBaseline Field.",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -63,6 +66,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(field_router)
 
 BUNDLED_VAL_FILE = os.path.join(os.path.dirname(__file__), "data", "validation_results.json")
 TMP_VAL_FILE = "/tmp/validation_results.json"

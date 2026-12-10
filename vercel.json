@@ -7,9 +7,16 @@
       "destination": "/api/index.py"
     },
     {
+      "source": "/field",
+      "destination": "/field/index.html"
+    },
+    {
+      "source": "/field/(.*)",
+      "destination": "/field/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
 }
-

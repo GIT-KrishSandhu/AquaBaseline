@@ -58,7 +58,13 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Status & Simulated Chip */}
-          <div className="hidden sm:flex items-center gap-3">
+          <div className="hidden sm:flex items-center gap-2">
+            <a
+              href={typeof window !== 'undefined' && window.location.port === '5173' ? 'http://localhost:5174/field/' : '/field/'}
+              className="px-3 py-1 rounded-full bg-primary-soft border border-primary/30 text-primary-dark text-xs font-bold hover:bg-primary hover:text-white transition"
+            >
+              Field App
+            </a>
             <SimulatedDataChip />
           </div>
 

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F0F9FF;
+  --bg-soft: #E0F2FE;
+  --surface: #FFFFFF;
+  --border: #D8E9F0;
+  --ink: #0B2E3B;
+  --muted: #4F6B78;
+  --primary: #0D9488;
+  --primary-dark: #0F766E;
+  --cyan: #06B6D4;
+  --cyan-soft: #CFFAFE;
+  --green: #16A34A;
+  --green-soft: #DCFCE7;
+  --amber: #B45309;
+  --danger: #DC2626;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', 'Noto Sans Devanagari', system-ui, sans-serif;
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.outdoor-mode {
+  font-size: 18px;
+  --ink: #06202B;
+}
+
+.outdoor-mode .field-card {
+  border-width: 2px;
+  border-color: #94A3B8;
+  box-shadow: 0 4px 12px rgba(6, 32, 43, 0.14);
+}
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+@keyframes ripplePulse {
+  0% { transform: scale(0.8); opacity: 0.75; }
+  100% { transform: scale(2.1); opacity: 0; }
+}
+
+.animate-ripple { animation: ripplePulse 1.8s cubic-bezier(0, 0.2, 0.8, 1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ripple, .animate-pulse, .animate-bounce { animation: none !important; }
+  * { transition-duration: 0.01ms !important; }
+}
+
+.pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }

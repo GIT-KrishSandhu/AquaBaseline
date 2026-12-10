@@ -1,0 +1,27 @@
+# AquaBaseline Field Build Progress (Mode A)
+
+- [x] **M1: Backend models, state machine, seed data, pytest**
+  - [x] `backend/app/field/schemas.py`
+  - [x] `backend/app/field/state_machine.py`
+  - [x] `backend/app/field/db.py` (tables + seed 4 workers, 6 meters)
+- [x] **M2: Alert source, notifications, escalation, verification, sync, demo endpoints**
+  - [x] `backend/app/field/services.py` (AquaBaselineAlertSource, verification, escalation)
+  - [x] `backend/app/field/router.py` (all `/api/field/*` endpoints)
+  - [x] Mount in `backend/app/main.py` + `backend/tests/test_field.py` passing (17/17 total pytest tests passed)
+- [x] **M3: Field PWA scaffold, design tokens, i18n, phone frame, API client**
+  - [x] `field/package.json`, `vite.config.ts` (PWA + `/field/` base), Tailwind
+  - [x] `field/src/i18n/` (`en` / `hi` parity)
+  - [x] `field/src/components/PhoneFrame.tsx` + Demo Controls + Explainer
+  - [x] `field/src/lib/api.ts` & `field/src/lib/offlineQueue.ts`
+- [x] **M4: Worker flow end-to-end**
+  - [x] Persona picker, Tasks, Job detail, Scan meter, Checklist + evidence, Outcome, Verification
+- [x] **M5: Supervisor views, offline sync, QR sheet, Alerts centre**
+  - [x] Supervisor Overview, Jobs (reassign), Team, Profile
+  - [x] Alerts centre with channel previews + `/qr` printable sheet
+- [x] **M6: Polish & unified Vercel build**
+  - [x] Hindi & Outdoor mode, 390x844 verified, PWA manifest/icons/sw.js
+  - [x] Unified `vercel.json` + `package.json` build passing
+- [x] **M7: Deliverables & docs**
+  - [x] 14 screenshots + silent demo recording (`demo_capture.webm`, 0 console errors)
+  - [x] `demo_script_60s.md`, `shotlist.md`, `portfolio_addon.md`, `SUBMISSION_NOTES.md`, `docs/FUTURE_WORK.md`
+  - [x] Local git commit prepared

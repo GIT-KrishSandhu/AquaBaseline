@@ -44,3 +44,10 @@
 - **Decision:** Standardized on exactly **8 slides** strictly matching the student journey order from problem to ethical disclosure.
 - **Outcome:** Ensures complete compliance with the 1M1B submission rubric while preserving large, readable typography and screenshot evidence.
 
+---
+
+## Decision 6: AquaBaseline Field Mode A & Unified Vercel Deployment
+- **Context:** Extending AquaBaseline with AquaBaseline Field (`field/` PWA + `backend/app/field/`).
+- **Decision:** Chose **Mode A** (extend `./aquabaseline/`) sharing the SQLite database and `AquaBaselineAlertSource` feedback loop. Built `field/` with `base: '/field/'` and copied `field/dist` into `frontend/dist/field` during root `npm run build`, routed via `vercel.json`.
+- **Outcome:** One single Vercel deployment serves the main web app at `/`, the Field PWA at `/field/`, and all FastAPI + Field routes at `/api/*` and `/api/field/*` with zero extra hosting cost.
+
