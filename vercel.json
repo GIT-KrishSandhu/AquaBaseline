@@ -1,6 +1,21 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "frontend/dist",
+  "headers": [
+    {
+      "source": "/docs/(.*).pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "inline; filename=\"AquaBaseline_Meter_Brief.pdf\"" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    }
+  ],
+  "functions": {
+    "api/index.py": {
+      "excludeFiles": "{data/raw/**,deliverables/**,docs/**,scripts/**,backend/tests/**,.agents/**}"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/(.*)",
@@ -15,7 +30,7 @@
       "destination": "/field/index.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api/|field/|docs/|assets/).*)",
       "destination": "/index.html"
     }
   ]

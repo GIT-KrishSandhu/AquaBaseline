@@ -1,8 +1,11 @@
 deliverables/
 docs/
 scripts/
+data/raw/
 backend/tests/
 backend/.venv/
+.agents/
 render.yaml
 PROGRESS.md
+PROGRESS_ENHANCEMENT.md
 README.md
