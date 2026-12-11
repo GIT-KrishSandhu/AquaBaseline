@@ -19,7 +19,8 @@
   --danger: #DC2626;
 }
 
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   background: var(--bg);
@@ -40,18 +41,39 @@ html, body {
   box-shadow: 0 4px 12px rgba(6, 32, 43, 0.14);
 }
 
-.tabular-nums { font-variant-numeric: tabular-nums; }
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
 
 @keyframes ripplePulse {
-  0% { transform: scale(0.8); opacity: 0.75; }
-  100% { transform: scale(2.1); opacity: 0; }
+  0% {
+    transform: scale(0.8);
+    opacity: 0.75;
+  }
+
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
 }
 
-.animate-ripple { animation: ripplePulse 1.8s cubic-bezier(0, 0.2, 0.8, 1) infinite; }
+.animate-ripple {
+  animation: ripplePulse 1.8s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-ripple, .animate-pulse, .animate-bounce { animation: none !important; }
-  * { transition-duration: 0.01ms !important; }
+
+  .animate-ripple,
+  .animate-pulse,
+  .animate-bounce {
+    animation: none !important;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
 }
 
-.pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

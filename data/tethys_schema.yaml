@@ -1,0 +1,10 @@
+# Column & unit mapping for Tethys hourly building water CSVs
+# Used by scripts/prepare_tethys.py so real Zenodo CSVs drop in without code changes.
+timestamp_column: timestamp
+timestamp_utc: true
+local_timezone: Europe/Athens
+value_column: litres
+value_unit: litres  # litres | m3 (if m3, multiplied by 1000)
+building_id_column: building_id
+null_values: ["", "NA", "NaN", "null", "None"]
+min_valid_litres: 0.0

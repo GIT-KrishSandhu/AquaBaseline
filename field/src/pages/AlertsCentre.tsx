@@ -61,9 +61,8 @@ export const AlertsCentre: React.FC = () => {
                 if (!n.read_at) readMutation.mutate(n.id);
                 navigate(`/jobs/${n.work_order_id}`);
               }}
-              className={`field-card bg-surface rounded-2xl p-4 border transition cursor-pointer space-y-1.5 ${
-                n.read_at ? 'border-hairline opacity-80' : 'border-primary shadow-card'
-              }`}
+              className={`field-card bg-surface rounded-2xl p-4 border transition cursor-pointer space-y-1.5 ${n.read_at ? 'border-hairline opacity-80' : 'border-primary shadow-card'
+                }`}
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-primary">
@@ -84,3 +83,4 @@ export const AlertsCentre: React.FC = () => {
     </AppShell>
   );
 };
+

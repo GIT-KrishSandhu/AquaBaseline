@@ -469,3 +469,4 @@ def reset_field_demo() -> Dict[str, Any]:
     conn.close()
     sample = trigger_demo_scenario("hostel", "night_leak", 1000.0)
     return {"status": "reset", "seeded_work_order_id": sample["id"]}
+

@@ -80,3 +80,4 @@ export const SupervisorOverview: React.FC = () => {
     </AppShell>
   );
 };
+

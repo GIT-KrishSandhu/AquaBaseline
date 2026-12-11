@@ -176,3 +176,4 @@ def test_i18n_en_hi_key_parity():
         en_keys = set(data["en"].keys())
         hi_keys = set(data["hi"].keys())
         assert en_keys == hi_keys, f"Missing keys: {en_keys ^ hi_keys}"
+

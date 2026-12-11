@@ -45,7 +45,7 @@ export const AppShell: React.FC<{ title?: string; children: React.ReactNode }> =
             setTimeout(() => setSyncMsg(null), 3500);
           }
         })
-        .catch(() => {});
+        .catch(() => { });
     }
   }, [demoOffline, queryClient]);
 
@@ -120,8 +120,7 @@ export const AppShell: React.FC<{ title?: string; children: React.ReactNode }> =
                 to={tab.to}
                 end={tab.to === '/supervisor'}
                 className={({ isActive }) =>
-                  `relative flex flex-col items-center justify-center min-w-[64px] min-h-[48px] rounded-xl px-2 py-1 text-[11px] font-semibold transition ${
-                    isActive ? 'text-primary' : 'text-ink-muted hover:text-ink'
+                  `relative flex flex-col items-center justify-center min-w-[64px] min-h-[48px] rounded-xl px-2 py-1 text-[11px] font-semibold transition ${isActive ? 'text-primary' : 'text-ink-muted hover:text-ink'
                   }`
                 }
               >

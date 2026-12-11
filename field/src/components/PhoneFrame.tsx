@@ -172,17 +172,15 @@ export const PhoneFrame: React.FC<{ children: React.ReactNode }> = ({ children }
             <div className="grid grid-cols-2 gap-2">
               <button
                 onClick={() => { setPersonaId('w_ramesh'); navigate('/tasks'); }}
-                className={`py-2 px-3 rounded-xl font-semibold border transition ${
-                  personaId === 'w_ramesh' ? 'bg-primary text-white border-primary' : 'bg-sky-50 text-ink border-hairline hover:border-primary'
-                }`}
+                className={`py-2 px-3 rounded-xl font-semibold border transition ${personaId === 'w_ramesh' ? 'bg-primary text-white border-primary' : 'bg-sky-50 text-ink border-hairline hover:border-primary'
+                  }`}
               >
                 Ramesh ({t('persona_worker')})
               </button>
               <button
                 onClick={() => { setPersonaId('sup_sunita'); navigate('/supervisor'); }}
-                className={`py-2 px-3 rounded-xl font-semibold border transition ${
-                  personaId === 'sup_sunita' ? 'bg-primary text-white border-primary' : 'bg-sky-50 text-ink border-hairline hover:border-primary'
-                }`}
+                className={`py-2 px-3 rounded-xl font-semibold border transition ${personaId === 'sup_sunita' ? 'bg-primary text-white border-primary' : 'bg-sky-50 text-ink border-hairline hover:border-primary'
+                  }`}
               >
                 Sunita ({t('persona_supervisor')})
               </button>
@@ -236,17 +234,15 @@ export const PhoneFrame: React.FC<{ children: React.ReactNode }> = ({ children }
           <div className="grid grid-cols-2 gap-2 pt-1">
             <button
               onClick={() => handleSpeed(speedFactor === 15 ? 180 : 15)}
-              className={`py-2 px-2.5 rounded-xl border font-semibold flex items-center justify-center gap-1 ${
-                speedFactor > 15 ? 'bg-cyan-soft text-primary-dark border-cyan' : 'bg-sky-50 text-ink border-hairline'
-              }`}
+              className={`py-2 px-2.5 rounded-xl border font-semibold flex items-center justify-center gap-1 ${speedFactor > 15 ? 'bg-cyan-soft text-primary-dark border-cyan' : 'bg-sky-50 text-ink border-hairline'
+                }`}
             >
               <Zap className="w-3.5 h-3.5" /> {speedFactor}x Speed
             </button>
             <button
               onClick={() => setDemoOffline(!demoOffline)}
-              className={`py-2 px-2.5 rounded-xl border font-semibold flex items-center justify-center gap-1 ${
-                demoOffline ? 'bg-watch-soft text-watch border-watch' : 'bg-sky-50 text-ink border-hairline'
-              }`}
+              className={`py-2 px-2.5 rounded-xl border font-semibold flex items-center justify-center gap-1 ${demoOffline ? 'bg-watch-soft text-watch border-watch' : 'bg-sky-50 text-ink border-hairline'
+                }`}
             >
               {demoOffline ? <WifiOff className="w-3.5 h-3.5" /> : <Wifi className="w-3.5 h-3.5" />}
               {demoOffline ? 'Offline ON' : 'Online'}
@@ -309,3 +305,4 @@ export const PhoneFrame: React.FC<{ children: React.ReactNode }> = ({ children }
     </div>
   );
 };
+

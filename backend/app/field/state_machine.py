@@ -27,3 +27,4 @@ def validate_transition(from_status: str, to_status: str) -> None:
             status_code=409,
             detail=f"Illegal work-order transition from '{from_status}' to '{to_status}'. Allowed: {sorted(allowed)}",
         )
+

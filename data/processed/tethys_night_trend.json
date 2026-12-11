@@ -1,0 +1,3254 @@
+{
+  "bldg_1": [
+    {
+      "date": "2026-04-11",
+      "night_min_litres": 35.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-12",
+      "night_min_litres": 40.0,
+      "rolling_median": 130.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-13",
+      "night_min_litres": 155.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-14",
+      "night_min_litres": 155.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-15",
+      "night_min_litres": 135.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-19",
+      "night_min_litres": 35.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-20",
+      "night_min_litres": 145.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-21",
+      "night_min_litres": 150.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-22",
+      "night_min_litres": 145.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-25",
+      "night_min_litres": 40.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-26",
+      "night_min_litres": 35.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 155.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 150.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 135.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-30",
+      "night_min_litres": 145.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 145.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-02",
+      "night_min_litres": 40.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-03",
+      "night_min_litres": 35.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 155.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-05",
+      "night_min_litres": 150.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-06",
+      "night_min_litres": 150.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 145.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-08",
+      "night_min_litres": 150.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-09",
+      "night_min_litres": 40.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-10",
+      "night_min_litres": 35.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-11",
+      "night_min_litres": 135.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-12",
+      "night_min_litres": 150.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-13",
+      "night_min_litres": 140.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-14",
+      "night_min_litres": 155.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-15",
+      "night_min_litres": 130.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-16",
+      "night_min_litres": 40.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-17",
+      "night_min_litres": 40.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-18",
+      "night_min_litres": 150.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 150.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 140.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 135.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 125.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-23",
+      "night_min_litres": 35.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-24",
+      "night_min_litres": 30.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-25",
+      "night_min_litres": 150.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-01",
+      "night_min_litres": 160.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-02",
+      "night_min_litres": 130.0,
+      "rolling_median": 132.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-03",
+      "night_min_litres": 160.0,
+      "rolling_median": 132.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-04",
+      "night_min_litres": 150.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-05",
+      "night_min_litres": 170.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-06",
+      "night_min_litres": 40.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-07",
+      "night_min_litres": 30.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-08",
+      "night_min_litres": 135.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-09",
+      "night_min_litres": 160.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-10",
+      "night_min_litres": 135.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-13",
+      "night_min_litres": 35.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 35.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 145.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-16",
+      "night_min_litres": 160.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-17",
+      "night_min_litres": 155.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-19",
+      "night_min_litres": 140.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-20",
+      "night_min_litres": 30.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-23",
+      "night_min_litres": 150.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-24",
+      "night_min_litres": 160.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 130.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 135.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 160.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 155.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 30.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 145.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 125.0,
+      "rolling_median": 145.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-08",
+      "night_min_litres": 130.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-09",
+      "night_min_litres": 135.0,
+      "rolling_median": 137.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-10",
+      "night_min_litres": 135.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-12",
+      "night_min_litres": 40.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-13",
+      "night_min_litres": 155.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 150.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-15",
+      "night_min_litres": 150.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-16",
+      "night_min_litres": 135.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-18",
+      "night_min_litres": 35.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-19",
+      "night_min_litres": 40.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-20",
+      "night_min_litres": 150.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-21",
+      "night_min_litres": 150.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-22",
+      "night_min_litres": 145.0,
+      "rolling_median": 135.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-23",
+      "night_min_litres": 165.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-24",
+      "night_min_litres": 150.0,
+      "rolling_median": 147.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-25",
+      "night_min_litres": 40.0,
+      "rolling_median": 147.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 35.0,
+      "rolling_median": 147.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 140.0,
+      "rolling_median": 147.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-30",
+      "night_min_litres": 140.0,
+      "rolling_median": 142.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-31",
+      "night_min_litres": 140.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-01",
+      "night_min_litres": 30.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-02",
+      "night_min_litres": 35.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-03",
+      "night_min_litres": 135.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 150.0,
+      "rolling_median": 140.0,
+      "creeping_up": false
+    }
+  ],
+  "bldg_2": [
+    {
+      "date": "2026-04-15",
+      "night_min_litres": 335.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-16",
+      "night_min_litres": 265.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-17",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-18",
+      "night_min_litres": 145.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-19",
+      "night_min_litres": 140.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-22",
+      "night_min_litres": 295.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-26",
+      "night_min_litres": 130.0,
+      "rolling_median": 277.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 305.0,
+      "rolling_median": 277.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 290.0,
+      "rolling_median": 277.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 335.0,
+      "rolling_median": 277.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-30",
+      "night_min_litres": 350.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-02",
+      "night_min_litres": 155.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-03",
+      "night_min_litres": 145.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 305.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-05",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-06",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 320.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-08",
+      "night_min_litres": 340.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-09",
+      "night_min_litres": 130.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-10",
+      "night_min_litres": 160.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-11",
+      "night_min_litres": 315.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-12",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-13",
+      "night_min_litres": 325.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-14",
+      "night_min_litres": 300.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-18",
+      "night_min_litres": 315.0,
+      "rolling_median": 297.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 315.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 325.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 305.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 325.0,
+      "rolling_median": 315.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-23",
+      "night_min_litres": 155.0,
+      "rolling_median": 315.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-24",
+      "night_min_litres": 135.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-25",
+      "night_min_litres": 330.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-26",
+      "night_min_litres": 305.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-27",
+      "night_min_litres": 295.0,
+      "rolling_median": 310.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-28",
+      "night_min_litres": 310.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-29",
+      "night_min_litres": 330.0,
+      "rolling_median": 312.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-30",
+      "night_min_litres": 155.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-31",
+      "night_min_litres": 145.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-01",
+      "night_min_litres": 275.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-08",
+      "night_min_litres": 260.0,
+      "rolling_median": 300.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-09",
+      "night_min_litres": 320.0,
+      "rolling_median": 300.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-10",
+      "night_min_litres": 305.0,
+      "rolling_median": 300.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-11",
+      "night_min_litres": 290.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 110.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 300.0,
+      "rolling_median": 297.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-16",
+      "night_min_litres": 295.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-17",
+      "night_min_litres": 285.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-20",
+      "night_min_litres": 140.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-21",
+      "night_min_litres": 145.0,
+      "rolling_median": 280.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-22",
+      "night_min_litres": 320.0,
+      "rolling_median": 280.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-23",
+      "night_min_litres": 290.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-24",
+      "night_min_litres": 305.0,
+      "rolling_median": 290.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-25",
+      "night_min_litres": 265.0,
+      "rolling_median": 290.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-26",
+      "night_min_litres": 330.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-27",
+      "night_min_litres": 120.0,
+      "rolling_median": 290.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-28",
+      "night_min_litres": 145.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 300.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 280.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 310.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 315.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-03",
+      "night_min_litres": 285.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 135.0,
+      "rolling_median": 287.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 335.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 325.0,
+      "rolling_median": 295.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-11",
+      "night_min_litres": 155.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-12",
+      "night_min_litres": 140.0,
+      "rolling_median": 282.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-13",
+      "night_min_litres": 305.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 320.0,
+      "rolling_median": 292.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-15",
+      "night_min_litres": 340.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-16",
+      "night_min_litres": 305.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-17",
+      "night_min_litres": 320.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-18",
+      "night_min_litres": 145.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-19",
+      "night_min_litres": 135.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-20",
+      "night_min_litres": 325.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-21",
+      "night_min_litres": 310.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-22",
+      "night_min_litres": 265.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-23",
+      "night_min_litres": 300.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-24",
+      "night_min_litres": 315.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-25",
+      "night_min_litres": 145.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 140.0,
+      "rolling_median": 305.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-27",
+      "night_min_litres": 315.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-28",
+      "night_min_litres": 325.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 310.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-30",
+      "night_min_litres": 305.0,
+      "rolling_median": 307.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-31",
+      "night_min_litres": 280.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-01",
+      "night_min_litres": 140.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-02",
+      "night_min_litres": 155.0,
+      "rolling_median": 302.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-03",
+      "night_min_litres": 275.0,
+      "rolling_median": 290.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 355.0,
+      "rolling_median": 290.0,
+      "creeping_up": false
+    }
+  ],
+  "bldg_3": [
+    {
+      "date": "2026-04-25",
+      "night_min_litres": 900.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-26",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1000.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1000.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-30",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 1300.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-02",
+      "night_min_litres": 900.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-03",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-05",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-06",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-08",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-09",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-10",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-11",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-12",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-13",
+      "night_min_litres": 850.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 900.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 1350.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-23",
+      "night_min_litres": 950.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-24",
+      "night_min_litres": 900.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-25",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1000.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-26",
+      "night_min_litres": 1300.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-27",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-28",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-29",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-30",
+      "night_min_litres": 800.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-31",
+      "night_min_litres": 900.0,
+      "rolling_median": 1000.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-01",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-02",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-03",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-05",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-06",
+      "night_min_litres": 950.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-07",
+      "night_min_litres": 950.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-08",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-09",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-10",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-13",
+      "night_min_litres": 900.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-17",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-18",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-19",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-20",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-21",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-22",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-23",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-24",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-25",
+      "night_min_litres": 1300.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-26",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-27",
+      "night_min_litres": 950.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-28",
+      "night_min_litres": 950.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-03",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-04",
+      "night_min_litres": 950.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 900.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-08",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-09",
+      "night_min_litres": 1350.0,
+      "rolling_median": 1025.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-10",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-11",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-12",
+      "night_min_litres": 850.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-13",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-15",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-16",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-17",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-18",
+      "night_min_litres": 950.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-19",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-20",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-21",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-22",
+      "night_min_litres": 1150.0,
+      "rolling_median": 1125.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-23",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-24",
+      "night_min_litres": 1200.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-25",
+      "night_min_litres": 950.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 850.0,
+      "rolling_median": 1100.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-27",
+      "night_min_litres": 1050.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-28",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 1100.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-02",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1050.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-03",
+      "night_min_litres": 1250.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 1000.0,
+      "rolling_median": 1075.0,
+      "creeping_up": false
+    }
+  ],
+  "bldg_4": [
+    {
+      "date": "2026-04-18",
+      "night_min_litres": 17.5,
+      "rolling_median": 45.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-19",
+      "night_min_litres": 17.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-20",
+      "night_min_litres": 48.5,
+      "rolling_median": 45.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-21",
+      "night_min_litres": 42.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-22",
+      "night_min_litres": 45.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-23",
+      "night_min_litres": 52.5,
+      "rolling_median": 45.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-24",
+      "night_min_litres": 46.5,
+      "rolling_median": 45.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-25",
+      "night_min_litres": 18.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-26",
+      "night_min_litres": 16.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 52.0,
+      "rolling_median": 45.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 55.5,
+      "rolling_median": 45.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 50.0,
+      "rolling_median": 45.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-30",
+      "night_min_litres": 50.0,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 53.0,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 49.5,
+      "rolling_median": 49.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-05",
+      "night_min_litres": 48.0,
+      "rolling_median": 49.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-06",
+      "night_min_litres": 45.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 48.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-08",
+      "night_min_litres": 49.5,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-09",
+      "night_min_litres": 18.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-10",
+      "night_min_litres": 19.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-11",
+      "night_min_litres": 44.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-12",
+      "night_min_litres": 51.5,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-13",
+      "night_min_litres": 50.5,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-14",
+      "night_min_litres": 50.0,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-15",
+      "night_min_litres": 50.5,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-16",
+      "night_min_litres": 17.0,
+      "rolling_median": 48.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-17",
+      "night_min_litres": 18.0,
+      "rolling_median": 48.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-18",
+      "night_min_litres": 46.5,
+      "rolling_median": 47.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 53.5,
+      "rolling_median": 47.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 47.0,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 48.0,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 43.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-23",
+      "night_min_litres": 17.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-27",
+      "night_min_litres": 44.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-28",
+      "night_min_litres": 48.5,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-29",
+      "night_min_litres": 48.5,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-30",
+      "night_min_litres": 17.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-02",
+      "night_min_litres": 52.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-03",
+      "night_min_litres": 44.5,
+      "rolling_median": 45.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-04",
+      "night_min_litres": 54.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-05",
+      "night_min_litres": 49.5,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-06",
+      "night_min_litres": 16.0,
+      "rolling_median": 47.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-07",
+      "night_min_litres": 17.5,
+      "rolling_median": 45.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-09",
+      "night_min_litres": 51.0,
+      "rolling_median": 46.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-10",
+      "night_min_litres": 49.5,
+      "rolling_median": 46.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-11",
+      "night_min_litres": 45.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-12",
+      "night_min_litres": 49.5,
+      "rolling_median": 48.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-13",
+      "night_min_litres": 17.5,
+      "rolling_median": 48.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 15.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 43.5,
+      "rolling_median": 44.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-16",
+      "night_min_litres": 51.5,
+      "rolling_median": 47.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-17",
+      "night_min_litres": 52.5,
+      "rolling_median": 47.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-18",
+      "night_min_litres": 52.5,
+      "rolling_median": 49.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-19",
+      "night_min_litres": 48.5,
+      "rolling_median": 49.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-20",
+      "night_min_litres": 16.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-21",
+      "night_min_litres": 17.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-22",
+      "night_min_litres": 50.5,
+      "rolling_median": 49.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-25",
+      "night_min_litres": 48.0,
+      "rolling_median": 48.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-26",
+      "night_min_litres": 47.5,
+      "rolling_median": 47.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-27",
+      "night_min_litres": 17.5,
+      "rolling_median": 47.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-28",
+      "night_min_litres": 16.5,
+      "rolling_median": 45.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 40.5,
+      "rolling_median": 45.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 51.0,
+      "rolling_median": 47.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 51.0,
+      "rolling_median": 48.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 49.0,
+      "rolling_median": 48.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-03",
+      "night_min_litres": 46.5,
+      "rolling_median": 47.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-04",
+      "night_min_litres": 18.0,
+      "rolling_median": 47.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 18.5,
+      "rolling_median": 43.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 47.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 42.0,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-08",
+      "night_min_litres": 48.5,
+      "rolling_median": 46.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-09",
+      "night_min_litres": 42.0,
+      "rolling_median": 44.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-10",
+      "night_min_litres": 49.5,
+      "rolling_median": 44.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-11",
+      "night_min_litres": 15.5,
+      "rolling_median": 44.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-12",
+      "night_min_litres": 17.0,
+      "rolling_median": 44.2,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 45.0,
+      "rolling_median": 45.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-19",
+      "night_min_litres": 15.0,
+      "rolling_median": 43.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-20",
+      "night_min_litres": 46.5,
+      "rolling_median": 43.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-21",
+      "night_min_litres": 44.0,
+      "rolling_median": 43.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-22",
+      "night_min_litres": 43.5,
+      "rolling_median": 42.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-23",
+      "night_min_litres": 51.0,
+      "rolling_median": 43.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-24",
+      "night_min_litres": 46.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 15.0,
+      "rolling_median": 43.8,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-27",
+      "night_min_litres": 47.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-28",
+      "night_min_litres": 50.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 42.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-30",
+      "night_min_litres": 47.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-31",
+      "night_min_litres": 38.5,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 42.0,
+      "rolling_median": 44.5,
+      "creeping_up": false
+    }
+  ],
+  "bldg_5": [
+    {
+      "date": "2026-04-01",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-02",
+      "night_min_litres": 55.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-03",
+      "night_min_litres": 65.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-04",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-05",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-06",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-07",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-08",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-09",
+      "night_min_litres": 65.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-10",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-11",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-14",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-17",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-18",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-19",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-20",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-21",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-22",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-23",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-24",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-02",
+      "night_min_litres": 10.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-03",
+      "night_min_litres": 10.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 60.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 65.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-08",
+      "night_min_litres": 60.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-12",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-14",
+      "night_min_litres": 60.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-15",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-16",
+      "night_min_litres": 10.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-17",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-18",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 75.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-23",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-24",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-25",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-26",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-28",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-31",
+      "night_min_litres": 10.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-01",
+      "night_min_litres": 65.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-03",
+      "night_min_litres": 60.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-04",
+      "night_min_litres": 60.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-05",
+      "night_min_litres": 65.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-06",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-07",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-08",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-09",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-10",
+      "night_min_litres": 80.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-11",
+      "night_min_litres": 80.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-12",
+      "night_min_litres": 65.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-13",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-19",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-20",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-23",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-26",
+      "night_min_litres": 60.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-27",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-28",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 55.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 80.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-04",
+      "night_min_litres": 10.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 10.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 55.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 65.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-08",
+      "night_min_litres": 60.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-09",
+      "night_min_litres": 65.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-10",
+      "night_min_litres": 65.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-11",
+      "night_min_litres": 10.0,
+      "rolling_median": 57.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-13",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 70.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-15",
+      "night_min_litres": 75.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-17",
+      "night_min_litres": 70.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-18",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-25",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 10.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-27",
+      "night_min_litres": 65.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 65.0,
+      "rolling_median": 65.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-01",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-02",
+      "night_min_litres": 10.0,
+      "rolling_median": 62.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-03",
+      "night_min_litres": 60.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 70.0,
+      "rolling_median": 60.0,
+      "creeping_up": false
+    }
+  ],
+  "bldg_6": [
+    {
+      "date": "2026-04-07",
+      "night_min_litres": 210.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-08",
+      "night_min_litres": 250.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-09",
+      "night_min_litres": 235.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-10",
+      "night_min_litres": 255.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-11",
+      "night_min_litres": 135.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-12",
+      "night_min_litres": 155.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-13",
+      "night_min_litres": 265.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-14",
+      "night_min_litres": 240.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-17",
+      "night_min_litres": 220.0,
+      "rolling_median": 220.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-18",
+      "night_min_litres": 150.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-19",
+      "night_min_litres": 150.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-22",
+      "night_min_litres": 245.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-23",
+      "night_min_litres": 245.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-24",
+      "night_min_litres": 250.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-25",
+      "night_min_litres": 150.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-26",
+      "night_min_litres": 150.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-27",
+      "night_min_litres": 215.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-28",
+      "night_min_litres": 230.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-29",
+      "night_min_litres": 225.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-04-30",
+      "night_min_litres": 220.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-01",
+      "night_min_litres": 250.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-02",
+      "night_min_litres": 135.0,
+      "rolling_median": 220.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-03",
+      "night_min_litres": 135.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-04",
+      "night_min_litres": 255.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-05",
+      "night_min_litres": 255.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-06",
+      "night_min_litres": 240.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-07",
+      "night_min_litres": 220.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-11",
+      "night_min_litres": 245.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-15",
+      "night_min_litres": 215.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-17",
+      "night_min_litres": 180.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-18",
+      "night_min_litres": 235.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-19",
+      "night_min_litres": 200.0,
+      "rolling_median": 222.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-20",
+      "night_min_litres": 250.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-21",
+      "night_min_litres": 230.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-22",
+      "night_min_litres": 265.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-28",
+      "night_min_litres": 245.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-29",
+      "night_min_litres": 250.0,
+      "rolling_median": 242.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-30",
+      "night_min_litres": 150.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-05-31",
+      "night_min_litres": 145.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-01",
+      "night_min_litres": 255.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-02",
+      "night_min_litres": 235.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-03",
+      "night_min_litres": 185.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-12",
+      "night_min_litres": 245.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-13",
+      "night_min_litres": 150.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-14",
+      "night_min_litres": 130.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-15",
+      "night_min_litres": 210.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-16",
+      "night_min_litres": 245.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-17",
+      "night_min_litres": 225.0,
+      "rolling_median": 230.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-18",
+      "night_min_litres": 230.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-19",
+      "night_min_litres": 240.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-22",
+      "night_min_litres": 235.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-23",
+      "night_min_litres": 235.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-24",
+      "night_min_litres": 240.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-25",
+      "night_min_litres": 255.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-26",
+      "night_min_litres": 225.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-27",
+      "night_min_litres": 130.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-28",
+      "night_min_litres": 150.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-29",
+      "night_min_litres": 250.0,
+      "rolling_median": 232.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-06-30",
+      "night_min_litres": 245.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-01",
+      "night_min_litres": 255.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-02",
+      "night_min_litres": 245.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-03",
+      "night_min_litres": 215.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-04",
+      "night_min_litres": 165.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-05",
+      "night_min_litres": 150.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-06",
+      "night_min_litres": 275.0,
+      "rolling_median": 237.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-07",
+      "night_min_litres": 255.0,
+      "rolling_median": 242.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-08",
+      "night_min_litres": 215.0,
+      "rolling_median": 235.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-09",
+      "night_min_litres": 200.0,
+      "rolling_median": 220.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-10",
+      "night_min_litres": 220.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-11",
+      "night_min_litres": 135.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-12",
+      "night_min_litres": 160.0,
+      "rolling_median": 217.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-13",
+      "night_min_litres": 205.0,
+      "rolling_median": 215.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-14",
+      "night_min_litres": 205.0,
+      "rolling_median": 210.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-15",
+      "night_min_litres": 235.0,
+      "rolling_median": 210.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-16",
+      "night_min_litres": 270.0,
+      "rolling_median": 210.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-17",
+      "night_min_litres": 195.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-18",
+      "night_min_litres": 135.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-19",
+      "night_min_litres": 150.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-20",
+      "night_min_litres": 245.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-21",
+      "night_min_litres": 220.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-24",
+      "night_min_litres": 245.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-25",
+      "night_min_litres": 145.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-26",
+      "night_min_litres": 150.0,
+      "rolling_median": 200.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-27",
+      "night_min_litres": 240.0,
+      "rolling_median": 205.0,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-28",
+      "night_min_litres": 245.0,
+      "rolling_median": 212.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-07-29",
+      "night_min_litres": 250.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-01",
+      "night_min_litres": 150.0,
+      "rolling_median": 227.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-02",
+      "night_min_litres": 150.0,
+      "rolling_median": 207.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-03",
+      "night_min_litres": 250.0,
+      "rolling_median": 207.5,
+      "creeping_up": false
+    },
+    {
+      "date": "2026-08-04",
+      "night_min_litres": 240.0,
+      "rolling_median": 230.0,
+      "creeping_up": false
+    }
+  ]
+}

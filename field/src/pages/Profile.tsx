@@ -70,3 +70,4 @@ export const Profile: React.FC = () => {
     </AppShell>
   );
 };
+

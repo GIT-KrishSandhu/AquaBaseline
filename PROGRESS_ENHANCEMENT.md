@@ -1,0 +1,28 @@
+# AquaBaseline Enhancement Progress
+
+- [x] **M0: Audit & baseline**
+  - [x] Baseline tests & builds verified (`17/17` pytest, `frontend` + `field` builds)
+  - [x] `unslop` skill installed into `.agents/skills/unslop`
+  - [x] Before screenshots in `docs/unslop/before/`
+  - [x] `docs/ENHANCEMENT_PLAN.md` created
+- [x] **M1: Real data pipeline (W1)**
+  - [x] `data/tethys_schema.yaml` + `scripts/make_tethys_standin.py` + `scripts/prepare_tethys.py`
+  - [x] `data/processed/` compact artifacts (< 10 MB) + `data/DATA_ATTRIBUTION.md`
+  - [x] `scripts/run_validation_real.py` -> `data/processed/validation_real.json`
+  - [x] Stateless `/api/real/*` routes + pytest suite (20/20 passed) + size guard
+- [ ] **M2: Simplify flow & wording (W2)**
+  - [ ] 5-item nav (`Today`, `Buildings`, `Problems and fixes`, `Savings and impact`, `Learn`)
+  - [ ] Role-based welcome, Glossary, "Why colleges need this" + calculator + FAQ
+  - [ ] Copy deck applied + banned-jargon test passing
+- [ ] **M3: Meter guide PDF link (W3)**
+  - [ ] `frontend/public/docs/AquaBaseline_Meter_Brief.pdf` + 3 links + `vercel.json` headers
+- [ ] **M4: Wire real/stand-in data into new screens**
+  - [ ] Today, Buildings, Problems & fixes, Practice mode, browser-persisted feedback
+- [ ] **M5: Unslop frontend (W4 Part A)**
+  - [ ] `UNSLOP_AUDIT.md`, `UNSLOP_DIRECTION.md`, self-hosted font, after screenshots, `UNSLOP_REPORT.md`
+- [ ] **M6: Repo cleaning (W4 Part B)**
+  - [ ] `CLEANUP_LOG.md`, dead-code/lint pass, plain-voice `README.md`
+- [ ] **M7: Vercel hardening & verification (W5)**
+  - [ ] `vercel.json` hardening, `scripts/smoke_prod.mjs`, clean-venv prod simulation, `DEPLOY_VERCEL.md`
+- [ ] **M8: Handover docs**
+  - [ ] `MAINTENANCE.md`, `CHANGELOG_ENHANCEMENTS.md`, `STUDENT_MUST_DO.md`, `MENTOR_QA.md`

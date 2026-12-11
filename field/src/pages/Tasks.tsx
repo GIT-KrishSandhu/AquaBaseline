@@ -122,3 +122,4 @@ export const Tasks: React.FC = () => {
     </AppShell>
   );
 };
+

@@ -40,6 +40,14 @@ from .db import (
 from .metrics import compute_esg_and_scaleup
 from .quality import audit_dataset_csv
 from .research import get_research_summary, get_dataset_path
+from .real_data import (
+    get_real_buildings_summary,
+    get_real_series,
+    get_real_events,
+    get_real_night_trend,
+    get_real_validation,
+    run_practice_fault,
+)
 from .field.db import init_field_db
 from .field.router import router as field_router
 
@@ -268,3 +276,45 @@ def trigger_validation_run(background_tasks: BackgroundTasks):
         return {"status": "success", "message": "Validation experiment executed and saved.", "results": results}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+
+# ============================================================
+# W1 Real-Data (Tethys / Stand-in) Stateless Endpoints
+# ============================================================
+
+@app.get("/api/real/buildings")
+def real_buildings():
+    return get_real_buildings_summary()
+
+
+@app.get("/api/real/series")
+def real_series(
+    building: str = Query("bldg_1"),
+    limit: int = Query(336, ge=24, le=2160),
+):
+    return get_real_series(building_id=building, limit=limit)
+
+
+@app.get("/api/real/events")
+def real_events(building: Optional[str] = Query(None)):
+    return get_real_events(building_id=building)
+
+
+@app.get("/api/real/night-trend")
+def real_night_trend(building: str = Query("bldg_1")):
+    return get_real_night_trend(building_id=building)
+
+
+@app.get("/api/real/validation")
+def real_validation():
+    return get_real_validation()
+
+
+@app.post("/api/real/practice-fault")
+def real_practice_fault(payload: Dict[str, Any]):
+    return run_practice_fault(
+        building_id=payload.get("building_id", "bldg_1"),
+        fault_type=payload.get("fault_type", "night_leak"),
+        magnitude_l_h=float(payload.get("magnitude_l_h", 1000.0)),
+        nights=int(payload.get("nights", 3)),
+    )

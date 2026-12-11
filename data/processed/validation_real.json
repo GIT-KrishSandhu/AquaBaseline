@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-12-11T14:17:36.471526+00:00",
+  "is_standin": true,
+  "honesty_note": "No confirmed leaks exist in this dataset, so we test by adding pretend leaks to quiet nights. Untouched-week alerts are reported as workload (events/building/month), not false positives.",
+  "building_results": [
+    {
+      "building_id": "bldg_1",
+      "building_label": "Building 1 (anonymised)",
+      "availability_pct": 77.9,
+      "events_per_month_workload": 1.33,
+      "caught_1000_lh": 5,
+      "tested_nights": 5
+    },
+    {
+      "building_id": "bldg_2",
+      "building_label": "Building 2 (anonymised)",
+      "availability_pct": 74.0,
+      "events_per_month_workload": 0.0,
+      "caught_1000_lh": 5,
+      "tested_nights": 5
+    },
+    {
+      "building_id": "bldg_3",
+      "building_label": "Building 3 (anonymised)",
+      "availability_pct": 81.8,
+      "events_per_month_workload": 2.0,
+      "caught_1000_lh": 1,
+      "tested_nights": 5
+    },
+    {
+      "building_id": "bldg_4",
+      "building_label": "Building 4 (anonymised)",
+      "availability_pct": 71.0,
+      "events_per_month_workload": 1.0,
+      "caught_1000_lh": 5,
+      "tested_nights": 5
+    },
+    {
+      "building_id": "bldg_5",
+      "building_label": "Building 5 (anonymised)",
+      "availability_pct": 68.0,
+      "events_per_month_workload": 0.33,
+      "caught_1000_lh": 5,
+      "tested_nights": 5
+    },
+    {
+      "building_id": "bldg_6",
+      "building_label": "Building 6 (anonymised)",
+      "availability_pct": 75.7,
+      "events_per_month_workload": 1.0,
+      "caught_1000_lh": 5,
+      "tested_nights": 5
+    }
+  ],
+  "sensitivity_by_leak_size": [
+    {
+      "leak_l_per_hour": 250,
+      "caught": 20,
+      "total": 30,
+      "catch_pct": 66.7,
+      "daily_iqr_catch_pct": 0.0,
+      "flat_threshold_catch_pct": 0.0
+    },
+    {
+      "leak_l_per_hour": 500,
+      "caught": 25,
+      "total": 30,
+      "catch_pct": 83.3,
+      "daily_iqr_catch_pct": 0.0,
+      "flat_threshold_catch_pct": 0.0
+    },
+    {
+      "leak_l_per_hour": 1000,
+      "caught": 26,
+      "total": 30,
+      "catch_pct": 86.7,
+      "daily_iqr_catch_pct": 0.0,
+      "flat_threshold_catch_pct": 0.0
+    },
+    {
+      "leak_l_per_hour": 2000,
+      "caught": 28,
+      "total": 30,
+      "catch_pct": 93.3,
+      "daily_iqr_catch_pct": 0.0,
+      "flat_threshold_catch_pct": 66.7
+    }
+  ]
+}

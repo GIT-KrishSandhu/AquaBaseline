@@ -1,22 +1,64 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Offline | AquaBaseline Field</title>
-    <style>
-      body { font-family: system-ui, sans-serif; background: #F0F9FF; color: #0B2E3B; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; padding: 24px; text-align: center; }
-      .card { background: #FFF; border: 1px solid #D8E9F0; border-radius: 20px; padding: 28px; max-width: 340px; box-shadow: 0 8px 24px rgba(13,148,136,0.08); }
-      h1 { font-size: 20px; margin: 0 0 8px; }
-      p { font-size: 15px; color: #4F6B78; line-height: 1.5; margin: 0 0 18px; }
-      button { background: #0D9488; color: #FFF; border: none; border-radius: 999px; padding: 12px 24px; font-weight: 600; font-size: 15px; cursor: pointer; }
-    </style>
-  </head>
-  <body>
-    <div class="card">
-      <h1>You are offline</h1>
-      <p>AquaBaseline Field will automatically sync your queued updates when signal returns.</p>
-      <button onclick="location.reload()">Try again</button>
-    </div>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline | AquaBaseline Field</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #F0F9FF;
+      color: #0B2E3B;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .card {
+      background: #FFF;
+      border: 1px solid #D8E9F0;
+      border-radius: 20px;
+      padding: 28px;
+      max-width: 340px;
+      box-shadow: 0 8px 24px rgba(13, 148, 136, 0.08);
+    }
+
+    h1 {
+      font-size: 20px;
+      margin: 0 0 8px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #4F6B78;
+      line-height: 1.5;
+      margin: 0 0 18px;
+    }
+
+    button {
+      background: #0D9488;
+      color: #FFF;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 24px;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>You are offline</h1>
+    <p>AquaBaseline Field will automatically sync your queued updates when signal returns.</p>
+    <button onclick="location.reload()">Try again</button>
+  </div>
+</body>
+
 </html>

@@ -330,3 +330,4 @@ export const JobDetail: React.FC = () => {
     </AppShell>
   );
 };
+
