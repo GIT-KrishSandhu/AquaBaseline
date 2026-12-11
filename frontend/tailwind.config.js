@@ -8,24 +8,24 @@ export default {
     extend: {
       colors: {
         sky: {
-          50: '#F0F9FF',
-          100: '#E0F2FE',
+          50: '#F6FAFC',
+          100: '#E8F3F8',
         },
         ink: {
-          DEFAULT: '#0B2E3B',
-          muted: '#4F6B78',
+          DEFAULT: '#0F2933',
+          muted: '#475569',
         },
         primary: {
           DEFAULT: '#0D9488',
           dark: '#0F766E',
-          soft: '#E6FFFA',
+          soft: '#E6F7F5',
         },
         cyan: {
           DEFAULT: '#06B6D4',
-          soft: '#CFFAFE',
+          soft: '#E0F7FA',
         },
         normal: {
-          DEFAULT: '#16A34A',
+          DEFAULT: '#15803D',
           soft: '#DCFCE7',
         },
         watch: {
@@ -33,26 +33,21 @@ export default {
           soft: '#FEF3C7',
         },
         alert: {
-          DEFAULT: '#DC2626',
+          DEFAULT: '#B91C1C',
           soft: '#FEE2E2',
         },
         surface: '#FFFFFF',
-        hairline: '#D8E9F0',
+        hairline: '#D8E6EE',
       },
       fontFamily: {
-        heading: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        heading: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        'card': '0 8px 24px rgba(13, 148, 136, 0.08)',
-        'card-hover': '0 12px 32px rgba(13, 148, 136, 0.14)',
+        card: '0 1px 3px rgba(15, 41, 51, 0.06)',
+        'card-hover': '0 4px 12px rgba(15, 41, 51, 0.08)',
       },
-      borderRadius: {
-        '2xl': '1rem',
-        '3xl': '1.5rem',
-      }
     },
   },
   plugins: [],
 }
-

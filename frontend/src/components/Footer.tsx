@@ -1,82 +1,54 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Info, Heart, ExternalLink } from 'lucide-react';
+import { FileText } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-surface border-t border-hairline mt-20 pt-12 pb-8 text-xs text-ink-muted">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div className="md:col-span-2 space-y-3">
-            <div className="flex items-center gap-2">
-              <span className="font-heading font-extrabold text-base text-ink">
-                AquaBaseline
-              </span>
-              <span className="px-2 py-0.5 rounded-full bg-cyan-soft text-primary font-semibold text-[10px]">
-                Prototype
-              </span>
-            </div>
-            <p className="text-ink-muted leading-relaxed max-w-md">
-              Smart Water Monitoring That Learns What "Normal" Looks Like. Capstone project for the 1M1B Green Skills and Applied AI for Climate Action internship.
+    <footer className="bg-surface border-t border-hairline mt-16 py-10 text-sm text-ink-muted">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="space-y-2">
+            <div className="font-semibold text-base text-ink">AquaBaseline</div>
+            <p className="max-w-sm">
+              Campus water monitoring that spots unusual water use early. Built by Krish Sandhu (KIET Group of Institutions, 1M1B capstone).
             </p>
-            <div className="flex items-center gap-2 text-ink text-xs font-medium">
-              <span>Author: Krish Sandhu</span>
-              <span>·</span>
-              <span>KIET Group of Institutions, UP, India</span>
-            </div>
           </div>
 
-          <div>
-            <h4 className="font-semibold text-ink uppercase tracking-wider text-[11px] mb-3">
-              Application Navigation
-            </h4>
-            <ul className="space-y-2">
-              <li><Link to="/dashboard" className="hover:text-primary transition">Live Dashboard</Link></li>
-              <li><Link to="/lab" className="hover:text-primary transition">Scenario Lab</Link></li>
-              <li><Link to="/alerts" className="hover:text-primary transition">Alerts & Feedback</Link></li>
-              <li><Link to="/data-quality" className="hover:text-primary transition">Data Quality Auditor</Link></li>
-              <li><Link to="/impact" className="hover:text-primary transition">ESG & Impact Roadmap</Link></li>
+          <div className="space-y-2">
+            <div className="font-semibold text-ink">Explore</div>
+            <ul className="space-y-1.5">
+              <li><Link to="/practice" className="hover:text-primary">Practice mode: try a leak</Link></li>
+              <li><Link to="/learn" className="hover:text-primary">Why colleges need this</Link></li>
+              <li><Link to="/check-data" className="hover:text-primary">Check my data (CSV tool)</Link></li>
+              <li><Link to="/learn#glossary" className="hover:text-primary">Plain-word glossary</Link></li>
             </ul>
           </div>
 
-          <div>
-            <h4 className="font-semibold text-ink uppercase tracking-wider text-[11px] mb-3">
-              Transparency & Ethics
-            </h4>
-            <ul className="space-y-2">
-              <li><Link to="/about" className="hover:text-primary transition">AI Tools Disclosed</Link></li>
-              <li><Link to="/validation" className="hover:text-primary transition">Empirical Validation</Link></li>
-              <li><Link to="/research" className="hover:text-primary transition">Research & Insights</Link></li>
-              <li><Link to="/story" className="hover:text-primary transition">Student Journey</Link></li>
-            </ul>
+          <div className="space-y-2">
+            <div className="font-semibold text-ink">For installers and partners</div>
+            <p>
+              <a
+                href="/docs/AquaBaseline_Meter_Brief.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Meter guide: what to buy, what it costs, how to fit it (PDF, 1 page), opens in a new tab"
+                className="inline-flex items-start gap-2 text-primary hover:text-primary-dark font-medium underline underline-offset-2"
+              >
+                <FileText className="w-4 h-4 mt-1 flex-shrink-0" strokeWidth={1.5} />
+                <span>Meter guide: what to buy, what it costs, how to fit it (PDF, 1 page)</span>
+              </a>
+            </p>
+            <p className="text-xs text-ink-muted">Prices checked Nov 2026 (indicative, not quotes)</p>
           </div>
         </div>
 
-        {/* Persistent Honesty Disclaimer Banner */}
-        <div className="p-4 rounded-2xl bg-sky-50 border border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5">
-            <Info className="w-5 h-5 text-primary flex-shrink-0" />
-            <span className="text-ink leading-normal">
-              <strong>Simulated Data Disclaimer:</strong> All meter readings, campus baselines, and cost/volume savings in this application are simulated and assumed for prototype validation. Real hardware integration and facilities team validation are the next planned steps.
-            </span>
-          </div>
-          <Link
-            to="/about"
-            className="flex-shrink-0 px-3 py-1.5 rounded-full bg-surface border border-hairline hover:border-primary text-ink hover:text-primary font-semibold text-xs transition"
-          >
-            Read Disclosure
-          </Link>
-        </div>
-
-        <div className="pt-4 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px]">
-          <span>© 2026 AquaBaseline · Krish Sandhu · 1M1B Climate Action Internship</span>
-          <div className="flex items-center gap-4">
-            <Link to="/about" className="hover:underline">Methodology & Limitations</Link>
-            <Link to="/validation" className="hover:underline">Validation Metrics</Link>
-          </div>
+        <div className="pt-6 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs">
+          <span>
+            Credits: Tethys dataset pipeline by Amaxilatis et al. (CC BY 4.0); Unslop design method by Damir Sokolovsky (CC BY 4.0).
+          </span>
+          <span>Not yet tested on physical KIET meters.</span>
         </div>
       </div>
     </footer>
   );
 };
-

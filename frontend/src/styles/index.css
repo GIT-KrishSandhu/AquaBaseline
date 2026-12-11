@@ -1,41 +1,45 @@
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --bg: #F0F9FF;
-  --bg-soft: #E0F2FE;
+  --bg: #F6FAFC;
   --surface: #FFFFFF;
-  --border: #D8E9F0;
-  --ink: #0B2E3B;
-  --muted: #4F6B78;
+  --border: #D8E6EE;
+  --ink: #0F2933;
+  --muted: #475569;
   --primary: #0D9488;
   --primary-dark: #0F766E;
   --cyan: #06B6D4;
-  --cyan-soft: #CFFAFE;
-  --green: #16A34A;
+  --green: #15803D;
   --green-soft: #DCFCE7;
   --amber: #B45309;
-  --danger: #DC2626;
+  --amber-soft: #FEF3C7;
+  --danger: #B91C1C;
+  --danger-soft: #FEE2E2;
 }
 
 body {
   margin: 0;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
   color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
   min-height: 100vh;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-}
-
-.hero-gradient {
-  background: linear-gradient(135deg, #E0F2FE 0%, #ECFEFF 45%, #DCFCE7 100%);
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
