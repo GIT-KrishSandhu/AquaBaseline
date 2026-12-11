@@ -1,74 +1,43 @@
-# AquaBaseline: Smart Water Monitoring That Learns What "Normal" Looks Like
+# AquaBaseline
 
-> **1M1B Capstone Project:** Green Skills and Applied AI for Climate Action  
-> **Author:** Krish Sandhu (krishsandhu21@gmail.com)  
-> **Institution:** KIET Group of Institutions, Uttar Pradesh, India  
-> **Prototype Status:** Simulated-Data Prototype · Assumed Baselines Disclosed
+AquaBaseline watches building water meters and flags unusual water use early so college maintenance teams can fix leaks sooner.
 
-AquaBaseline is an AI-powered smart water monitoring web application built with **React 18 + Vite** and **FastAPI + Scikit-Learn**. It replaces rigid campus-wide water thresholds by training localized, hour-aware **Isolation Forest** anomaly detection models that learn each building's individual diurnal rhythm.
+Built by Krish Sandhu (KIET Group of Institutions, 1M1B Green Skills and Applied AI for Climate Action capstone).
 
----
+## What is in this repository
 
-## Quick Start (5 Commands to Run)
+- `frontend/` - The main React + Vite + Tailwind web app (plain-language flow: `Today`, `Buildings`, `Problems and fixes`, `Savings and impact`, `Learn`, plus `Practice` and `Check my data`).
+- `field/` - The mobile-first worker PWA (`/field`) for maintenance staff to log checks and close work orders.
+- `backend/` - FastAPI API (`app/main.py`, `app/real_data.py`, `app/field_routes.py`) running statelessly on Vercel or locally.
+- `api/` - Vercel serverless entry point (`api/index.py`).
+- `scripts/` - Data preparation (`prepare_tethys.py`), validation (`run_validation_real.py`), jargon check (`check_jargon.mjs`), and production smoke test (`smoke_prod.mjs`).
+- `data/processed/` and `backend/app/data/processed/` - Prepared hourly water-use data, usual-level curves, and exported tree models.
 
-AquaBaseline runs entirely locally without paid cloud services, external databases, or API keys.
+## Honest data note
+
+- **Stand-in / real schema data:** The 6 campus-linked buildings currently run on a clearly labelled Tethys-schema stand-in dataset (`is_standin: true`) because the upstream Zenodo CSV files were not downloadable during this build. Swap in the real CSVs at any time with `scripts/prepare_tethys.py` (see `docs/STUDENT_MUST_DO.md`).
+- **Unusual use is not a confirmed leak:** Flagged events mean water ran much higher than usual for that hour of the week. Staff still need to inspect the building.
+- **Practice mode:** The pretend leak page (`Practice`) is clearly labelled as a simulated fault for demonstration only.
+- **Not yet field-tested:** AquaBaseline has not yet been connected to physical water meters at KIET or tested by a live facilities team.
+
+## Run locally
 
 ```bash
-# 1. Navigate to the project root
-cd aquabaseline
-
-# 2. Setup dependencies (installs Python backend virtualenv & frontend node modules)
+# 1. Install dependencies (one-time)
 npm run setup
 
-# 3. Start development servers (FastAPI on 8000 + Vite on 5173)
+# 2. Start backend (port 8000), frontend (5173), and field PWA (5174)
 npm run dev
-
-# 4. Open in browser:
-# http://localhost:5173
-
-# 5. Run automated unit & integration tests
-npm run test
 ```
 
----
+## Run tests and production builds
 
-## Deliverables & Scripts
+```bash
+npm run test
+npm run build
+```
 
-| Command | Action | Output Artifact |
-|---|---|---|
-| `npm run validate` | Runs 20-seed validation experiment | `backend/app/data/validation_results.json` |
-| `npm run deliverables` | Generates 8-slide portfolio deck | `deliverables/KrishSandhu_ProjectPortfolio.pptx` |
-| `npm run screenshots` | Captures full desktop & mobile PNGs | `deliverables/screenshots/*.png` |
+## Credits
 
----
-
-## Application Map (10 Pages)
-
-1. **Home (`/`):** Hero with water-ripple visualization, headline stats (276 L/day, 42 vs 30 L/day, 0/60 caught by daily rule), and 4-step engineering strip.
-2. **Story (`/story`):** The authentic 6-part student journey from problem discovery to campus scaling with a sticky navigation progress rail.
-3. **Research (`/research`):** 3 interactive Recharts analyzing 500 country-year records, 4 statistical insight cards, and raw data toggles.
-4. **Dashboard (`/dashboard`):** Real-time hourly waveforms with shaded 10th-90th percentile normal bands, KPI deltas, anomaly dots, and 7-day animated replay.
-5. **Scenario Lab (`/lab`):** Interactive fault injection (night leaks, tank overflows, stuck meters, data gaps, holidays) comparing AI detection with fixed daily rules.
-6. **Alerts (`/alerts`):** Actionable maintenance inbox with plain-language explanations, sensitivity slider, and plumber feedback loop.
-7. **Data Quality (`/data-quality`):** Drag-and-drop CSV auditor evaluating IQR outliers, single-year jumps, and the >2B implied population sanity rule.
-8. **Impact (`/impact`):** Six ESG metrics table (live vs assumed), interactive campus savings calculator (~50M L/yr), roadmap, and 95%/70% scale-up gate.
-9. **Validation (`/validation`):** Empirical 20-seed simulation findings (80-85% leak recall, 1.2-2.5% false alert days), ablation study, sensitivity matrices, and honest weaknesses.
-10. **About (`/about`):** Author profile, 1M1B program credentials, ethical AI tools disclosure, and student learning takeaways.
-
----
-
-## Tech Stack & Architecture
-
-- **Frontend:** React 18, Vite, TypeScript, Tailwind CSS v3, React Router v6, TanStack Query v5, Recharts, Lucide Icons.
-- **Backend:** Python 3.11+, FastAPI, Uvicorn, Scikit-Learn (Isolation Forest), Pandas, NumPy, SQLite3, Pytest.
-- **Deliverables Engine:** Python-pptx, Playwright (Chromium Headless).
-
----
-
-## Ethical Honesty & Academic Provenance
-
-1. **Simulated Data:** All 15-minute meter readings and buildings (Hostel Block A, Canteen, Academic Block B) are generated by a validated statistical simulator.
-2. **Assumed Baselines:** Per-capita consumption (276 L/day), leak losses (12%), campus size (5,000), and water targets (10% cut) are planning assumptions.
-3. **Synthetic Dataset Caveat:** Public Kaggle data analyzed on the Research page appears synthetic (as revealed by the implied 5-billion population check). Findings describe patterns in the dataset.
-4. **AI Assistants Disclosed:** Claude was used for assignment planning and drafting; Google Antigravity was used for autonomous full-stack engineering and verification.
-
+- **Tethys dataset schema and pipeline:** Amaxilatis et al., licensed under CC BY 4.0.
+- **Unslop design method:** Damir Sokolovsky (`unslop`), licensed under CC BY 4.0.
