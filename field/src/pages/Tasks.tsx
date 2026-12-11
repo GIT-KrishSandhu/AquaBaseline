@@ -50,9 +50,8 @@ export const Tasks: React.FC = () => {
           <button
             key={k}
             onClick={() => setTab(k)}
-            className={`min-h-[44px] rounded-xl text-xs font-bold transition ${
-              tab === k ? 'bg-primary text-white shadow-sm' : 'text-ink-muted hover:text-ink'
-            }`}
+            className={`min-h-[44px] rounded-xl text-xs font-bold transition ${tab === k ? 'bg-primary text-white shadow-sm' : 'text-ink-muted hover:text-ink'
+              }`}
           >
             {t(k)}
           </button>
