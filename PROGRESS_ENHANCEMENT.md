@@ -10,19 +10,19 @@
   - [x] `data/processed/` compact artifacts (< 10 MB) + `data/DATA_ATTRIBUTION.md`
   - [x] `scripts/run_validation_real.py` -> `data/processed/validation_real.json`
   - [x] Stateless `/api/real/*` routes + pytest suite (20/20 passed) + size guard
-- [ ] **M2: Simplify flow & wording (W2)**
-  - [ ] 5-item nav (`Today`, `Buildings`, `Problems and fixes`, `Savings and impact`, `Learn`)
-  - [ ] Role-based welcome, Glossary, "Why colleges need this" + calculator + FAQ
-  - [ ] Copy deck applied + banned-jargon test passing
-- [ ] **M3: Meter guide PDF link (W3)**
-  - [ ] `frontend/public/docs/AquaBaseline_Meter_Brief.pdf` + 3 links + `vercel.json` headers
-- [ ] **M4: Wire real/stand-in data into new screens**
-  - [ ] Today, Buildings, Problems & fixes, Practice mode, browser-persisted feedback
-- [ ] **M5: Unslop frontend (W4 Part A)**
-  - [ ] `UNSLOP_AUDIT.md`, `UNSLOP_DIRECTION.md`, self-hosted font, after screenshots, `UNSLOP_REPORT.md`
-- [ ] **M6: Repo cleaning (W4 Part B)**
-  - [ ] `CLEANUP_LOG.md`, dead-code/lint pass, plain-voice `README.md`
-- [ ] **M7: Vercel hardening & verification (W5)**
-  - [ ] `vercel.json` hardening, `scripts/smoke_prod.mjs`, clean-venv prod simulation, `DEPLOY_VERCEL.md`
-- [ ] **M8: Handover docs**
-  - [ ] `MAINTENANCE.md`, `CHANGELOG_ENHANCEMENTS.md`, `STUDENT_MUST_DO.md`, `MENTOR_QA.md`
+- [x] **M2: Simplify flow & wording (W2)**
+  - [x] 5-item nav (`Today`, `Buildings`, `Problems and fixes`, `Savings and impact`, `Learn`)
+  - [x] Role-based welcome, Glossary, "Why colleges need this" + calculator + FAQ
+  - [x] Copy deck applied + banned-jargon test passing
+- [x] **M3: Meter guide PDF link (W3)**
+  - [x] `frontend/public/docs/AquaBaseline_Meter_Brief.pdf` + 3 links + `vercel.json` headers
+- [x] **M4: Wire real/stand-in data into new screens**
+  - [x] Today, Buildings, Problems & fixes, Practice mode, browser-persisted feedback
+- [x] **M5: Unslop frontend (W4 Part A)**
+  - [x] `UNSLOP_AUDIT.md`, `UNSLOP_DIRECTION.md`, self-hosted font, after screenshots, `UNSLOP_REPORT.md`
+- [x] **M6: Repo cleaning (W4 Part B)**
+  - [x] `CLEANUP_LOG.md`, dead-code/lint pass, plain-voice `README.md`
+- [x] **M7: Vercel hardening & verification (W5)**
+  - [x] `vercel.json` hardening, `scripts/smoke_prod.mjs`, clean-venv prod simulation, `DEPLOY_VERCEL.md`
+- [x] **M8: Handover docs**
+  - [x] `MAINTENANCE.md`, `CHANGELOG_ENHANCEMENTS.md`, `STUDENT_MUST_DO.md`, `MENTOR_QA.md`
